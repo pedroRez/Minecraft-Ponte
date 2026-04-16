@@ -1,1 +1,7 @@
 .vs/
+[Bb]in/
+[Oo]bj/
+release/
+*.pdb
+*.cache
+*.log
